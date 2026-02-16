@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# CDK artifacts
+cdk.out/
+
+# TypeScript build artifacts (si alguien ejecuta tsc con emit)
+**/*.js
+**/*.d.ts
+**/*.js.map
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/

@@ -1,0 +1,31 @@
+{
+  "name": "medical-queue-service",
+  "version": "0.1.0",
+  "bin": {
+    "medical-queue-service": "bin/medical-queue-service.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "build:local": "bash scripts/build_local.sh",
+    "deploy:local": "bash scripts/deploy_local.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "aws-cdk": "2.1034.0",
+    "esbuild": "^0.27.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.949.0",
+    "@aws-sdk/client-sqs": "^3.949.0",
+    "@types/aws-lambda": "^8.10.159",
+    "aws-cdk-lib": "2.232.1",
+    "constructs": "^10.0.0",
+    "dotenv": "^17.2.3",
+    "mongodb": "^7.0.0",
+    "redis": "^5.9.0"
+  }
+}
